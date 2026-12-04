@@ -45,11 +45,9 @@ i ericosiu/ai-marketing-skills -s podcast-ops sales-playbook seo-ops short-form-
 i ericosiu/ai-marketing-skills -s yt-packaging-page
 i Vincentwei1021/anything2explainer -s anything2explainer
 i digitalsamba/claude-code-video-toolkit -s elevenlabs ffmpeg playwright-recording
-i higgsfield-ai/skills -s higgsfield-generate higgsfield-marketplace-cards higgsfield-product-photoshoot
 i nicepkg/ai-workflow -s ad-copy-generator blog-post-writer buyer-persona-generator fact-checker funnel-analysis infographic-creation newsletter-coach short-form-converter sponsor-pitch-generator
 i nicepkg/ai-workflow -s srt-translator thumbnail-concept-generator video-hook-generator video-script-writer video-title-optimizer youtube-seo-optimizer
 i wheresryan22/anatomy
-i patch-gg/pixelfx -s pixelfx
 i daymade/claude-code-skills -s competitors-analysis excel-automation meeting-minutes-taker meme-creator pdf-creator ppt-creator product-growth prompt-optimizer report-with-html
 i josiahsiegel/claude-plugin-marketplace -s viral-video-hooks-retention
 i vercel-labs/agent-browser -s agent-browser
@@ -85,11 +83,12 @@ i nexscope-ai/eCommerce-Skills -s shopify-cart-abandonment shopify-conversion-op
 i nexscope-ai/eCommerce-Skills -s shopify-seo shopify-store-setup shopify-upsell-cross-sell tiktok-influencer-marketing tiktok-live-selling tiktok-shop-affiliate-program
 i nexscope-ai/eCommerce-Skills -s tiktok-shop-content-strategy tiktok-shop-listing-optimization tiktok-shop-product-research tiktok-shop-trending-products
 i phuryn/pm-skills -s competitor-analysis gtm-strategy ideal-customer-profile market-sizing pre-mortem product-name user-personas value-prop-statements
-i mvanhorn/last30days-skill
 i K-Dense-AI/scientific-agent-skills
 i kepano/obsidian-skills -s defuddle
 i tradermonty/claude-trading-skills
 i b1rdmania/hinge-profile-optimizer -s hinge-profile-optimizer
 i harshitsinghbhandari/domain-expansion -s resume-critic
 i nexscope-ai/Amazon-Skills
+# Removed after the 2026-12-04 safety scan: curl|sh installers, browser-cookie access
+npx -y skills remove paperclip pi-agent unity-csharp-scripting -g -y </dev/null >/dev/null 2>&1 || true
 true

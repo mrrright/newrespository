@@ -1,0 +1,8 @@
+{
+  "name": "skills-cli-pinned",
+  "private": true,
+  "description": "Pinned installer used by skills-setup.sh; install with: npm ci --ignore-scripts",
+  "dependencies": {
+    "skills": "1.10.1"
+  }
+}

@@ -18,6 +18,6 @@ if ! sha256sum --check --status "$hashes" 2>/dev/null; then
   [ -n "$out" ] && echo "$out" >&2
   # Any failure (e.g. a pinned commit no longer reachable) means a real problem, so retry next session.
   if [ "$(printf '%s' "$out" | grep -c 'skill install failed' || true)" -eq 0 ]; then
-    sha256sum skills-setup.sh .claude/hooks/session-start.sh > "$hashes"
+    sha256sum skills-setup.sh .claude/hooks/session-start.sh tools/skills-cli/package-lock.json > "$hashes"
   fi
 fi

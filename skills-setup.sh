@@ -100,5 +100,5 @@ i b1rdmania/hinge-profile-optimizer@cd030d781662c93ce1ac917dae62ea243a1fb8bd -s 
 i harshitsinghbhandari/domain-expansion@a0583ddb3e9de3c97fc963753a4a042648a94799 -s resume-critic
 i nexscope-ai/Amazon-Skills@2bcb8cb019cfac6a1e420b11f86209df5ea47686
 # Removed after the 2026-12-04 safety scan: curl|sh installers, browser-cookie access
-npx -y skills remove paperclip pi-agent unity-csharp-scripting -g -y </dev/null >/dev/null 2>&1 || true
+"$skills_bin" remove paperclip pi-agent unity-csharp-scripting -g -y </dev/null >/dev/null 2>&1 || true
 true

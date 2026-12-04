@@ -40,8 +40,7 @@ i coreyhaines31/marketingskills -s ab-testing ad-creative ads ai-seo analytics c
 i coreyhaines31/marketingskills -s influencer-marketing launch lead-magnets marketing-ideas marketing-plan marketing-psychology offers pricing programmatic-seo prospecting public-relations
 i coreyhaines31/marketingskills -s referrals sales-enablement seo-audit social video
 i AgriciDaniel/claude-seo -s seo-content seo-image-gen seo-local seo-technical
-i ericosiu/ai-marketing-skills -s conversion-ops deck-generator finance-ops growth-engine lead-dossier manychat-ig-lead-magnet monday-reel-ideas outbound-engine packaging-youtube-thumbnails
-i ericosiu/ai-marketing-skills -s podcast-ops sales-playbook seo-ops short-form-pipeline social-post-carousel video-caption-generator video-clip-pipeline x-longform-post yt-competitive-analysis
+i ericosiu/ai-marketing-skills -s conversion-ops
 i ericosiu/ai-marketing-skills -s yt-packaging-page
 i Vincentwei1021/anything2explainer -s anything2explainer
 i digitalsamba/claude-code-video-toolkit -s elevenlabs ffmpeg playwright-recording
@@ -57,7 +56,7 @@ i obra/superpowers -s systematic-debugging verification-before-completion writin
 i juliusbrussee/caveman -s caveman caveman-compress
 i yusufkaraaslan/Skill_Seekers
 i microsoft/playwright-cli -s playwright-cli
-i sanjay3290/ai-skills -s gmail google-sheets notebooklm
+i sanjay3290/ai-skills -s notebooklm
 i google/agents-cli -s google-agents-cli-adk-code
 i mastra-ai/skills -s mastra
 i anthropics/knowledge-work-plugins -s analyze brand-review build-dashboard business-pulse call-summary campaign-plan cash-flow-snapshot compliance-check draft-response financial-statements

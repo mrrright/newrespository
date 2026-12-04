@@ -1,8 +1,19 @@
 #!/bin/bash
-# Skills from katalogus.json (npx skills add), installed globally for Claude Code
+# Skills from katalogus.json (skills add), installed globally for Claude Code
 # Each source is pinned to the commit that was reviewed (ClamAV, pattern search, Bandit) on 2026-12-04.
 # To update a source: review the new commit first, then change its @<commit>.
-i(){ timeout 600 npx -y skills@1.10.1 add "$@" -a claude-code -g -y </dev/null >/dev/null 2>&1 || echo "skill install failed: $1"; }
+# The installer and its dependencies are pinned in tools/skills-cli/package-lock.json (versions + sha512).
+# npm ci installs exactly that tree; --ignore-scripts skips package install scripts.
+cli_dir="$(cd "$(dirname "$0")" && pwd)/tools/skills-cli"
+if ! timeout 300 npm ci --prefix "$cli_dir" --ignore-scripts --no-audit --no-fund >/dev/null 2>&1; then
+  echo "skill install failed: npm ci (tools/skills-cli)"
+  exit 0
+fi
+skills_bin="$cli_dir/node_modules/.bin/skills"
+# Telemetry off. Per the skills docs this also turns off the skills.sh security-audit requests;
+# every source is pinned to a reviewed commit instead.
+export DISABLE_TELEMETRY=1
+i(){ timeout 600 "$skills_bin" add "$@" -a claude-code -g -y </dev/null >/dev/null 2>&1 || echo "skill install failed: $1"; }
 i anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6 -s algorithmic-art canvas-design doc-coauthoring docx frontend-design internal-comms mcp-builder pdf pptx skill-creator slack-gif-creator theme-factory web-artifacts-builder
 i anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6 -s webapp-testing xlsx
 i leonxlnx/taste-skill@952435f63acece7d2fcb4b4d3c1786c1c43603e0 -s design-taste-frontend

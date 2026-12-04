@@ -16,9 +16,8 @@ if ! sha256sum --check --status "$hashes" 2>/dev/null; then
   rm -f "$hashes"
   out=$(bash skills-setup.sh)
   [ -n "$out" ] && echo "$out" >&2
-  # One repo (ericosiu/ai-marketing-skills) always reports a failure: two of its skills
-  # have broken YAML upstream. More failures mean a real problem, so retry next session.
-  if [ "$(printf '%s' "$out" | grep -c 'skill install failed' || true)" -le 1 ]; then
+  # Any failure (e.g. a pinned commit no longer reachable) means a real problem, so retry next session.
+  if [ "$(printf '%s' "$out" | grep -c 'skill install failed' || true)" -eq 0 ]; then
     sha256sum skills-setup.sh .claude/hooks/session-start.sh > "$hashes"
   fi
 fi
